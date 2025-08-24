@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Entanglement Animation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Quantum Entanglement Demo</h1>
+        <canvas id="quantumCanvas" width="800" height="600"></canvas>
+        <div class="controls">
+            <button id="measureBtn">Measure Particle A</button>
+            <label>Distance: <input type="range" id="distanceSlider" min="100" max="600" value="300"></label>
+            <p id="stateInfo">Entangled particles: Measure one to see instant correlation!</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
